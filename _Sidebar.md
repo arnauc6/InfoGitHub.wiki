@@ -1,2 +1,3 @@
-(H)[[Home]] 
-(P1)[Pruebas]
+[[Home]] 
+
+[[Pruebas]]
